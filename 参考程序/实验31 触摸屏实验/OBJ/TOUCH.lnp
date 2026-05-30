@@ -39,6 +39,12 @@
 "..\obj\gt9271.o"
 "..\obj\ott2001a.o"
 "..\obj\touch.o"
+"..\obj\assets.o"
+"..\obj\game.o"
+"..\obj\input.o"
+"..\obj\map.o"
+"..\obj\physics.o"
+"..\obj\render.o"
 --strict --scatter "..\OBJ\TOUCH.sct"
 --summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
 --info sizes --info totals --info unused --info veneers

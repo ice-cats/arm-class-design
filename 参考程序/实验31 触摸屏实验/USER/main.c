@@ -6,6 +6,7 @@
 #include "lcd.h"
 #include "sdram.h"
 #include "touch.h"
+#include "game.h"
 /************************************************
  ALIENTEK 阿波罗STM32F7开发板 实验31
  触摸屏实验-HAL库函数版
@@ -187,16 +188,8 @@ int main(void)
     KEY_Init();                     //初始化按键
     SDRAM_Init();                   //初始化SDRAM
     LCD_Init();                     //LCD初始化
+    LCD_Display_Dir(1);             //800*480 landscape
 	tp_dev.init();				    //触摸屏初始化 
-  	POINT_COLOR=RED;
-	LCD_ShowString(30,50,200,16,16,"Apollo STM32F4/F7"); 
-	LCD_ShowString(30,70,200,16,16,"TOUCH TEST");	
-	LCD_ShowString(30,90,200,16,16,"ATOM@ALIENTEK");
-	LCD_ShowString(30,110,200,16,16,"2016/7/12");	 		
-   	if(tp_dev.touchtype!=0XFF)LCD_ShowString(30,130,200,16,16,"Press KEY0 to Adjust");//电阻屏才显示
-	delay_ms(1500);
- 	Load_Drow_Dialog();	 	
-	
-	if(tp_dev.touchtype&0X80)ctp_test();//电容屏测试
-	else rtp_test(); 					//电阻屏测试  									  	       
+    Game_Init();
+    Game_MainLoop();
 }

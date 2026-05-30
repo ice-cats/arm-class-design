@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python \"参考程序/实验31 触摸屏实验/tools/generate_placeholder_assets.py\")",
+      "Bash(python \"参考程序/实验31 触摸屏实验/tools/sprite_converter.py\" --input \"graphics/mario_bros.png\" --crop \"0,0,16,16\" --output \"参考程序/实验31 触摸屏实验/tools/test_output.c\" --name \"test_sprite\" --transparent \"255,0,255\")",
+      "Bash(python \"参考程序/实验31 触摸屏实验/tools/sprite_converter.py\" --input \"graphics/mario_bros.png\" --crop \"0,0,16,16\" --output \"参考程序/实验31 触摸屏实验/tools/test_output.c\" --name \"test_sprite_flip\" --flip-h)",
+      "Bash(python -c ' *)",
+      "Bash(python3 -c ' *)",
+      "Bash(python -c \"from PIL import Image; img = Image.open\\('graphics/mario_bros.png'\\); print\\(f'{img.size[0]}x{img.size[1]}, mode={img.mode}'\\)\")"
+    ]
+  }
+}

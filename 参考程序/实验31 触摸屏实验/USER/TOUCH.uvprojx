@@ -340,7 +340,7 @@
               <MiscControls></MiscControls>
               <Define>STM32F767xx,USE_HAL_DRIVER</Define>
               <Undefine></Undefine>
-              <IncludePath>..\CORE;..\OBJ;..\USER;..\HALLIB\STM32F7xx_HAL_Driver\Inc;..\SYSTEM\delay;..\SYSTEM\sys;..\SYSTEM\usart;..\HARDWARE\LED;..\HARDWARE\KEY;..\HARDWARE\LCD;..\HARDWARE\SDRAM;..\HARDWARE\IIC;..\HARDWARE\24CXX;..\HARDWARE\TOUCH;..\USMART</IncludePath>
+              <IncludePath>..\CORE;..\OBJ;..\USER;..\HALLIB\STM32F7xx_HAL_Driver\Inc;..\SYSTEM\delay;..\SYSTEM\sys;..\SYSTEM\usart;..\HARDWARE\LED;..\HARDWARE\KEY;..\HARDWARE\LCD;..\HARDWARE\SDRAM;..\HARDWARE\IIC;..\HARDWARE\24CXX;..\HARDWARE\TOUCH;..\HARDWARE\GAME;..\USMART</IncludePath>
             </VariousControls>
           </Cads>
           <Aads>
@@ -623,6 +623,41 @@
               <FileName>touch.c</FileName>
               <FileType>1</FileType>
               <FilePath>..\HARDWARE\TOUCH\touch.c</FilePath>
+            </File>
+          </Files>
+        </Group>
+        <Group>
+          <GroupName>GAME</GroupName>
+          <Files>
+            <File>
+              <FileName>assets.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\HARDWARE\GAME\assets.c</FilePath>
+            </File>
+            <File>
+              <FileName>game.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\HARDWARE\GAME\game.c</FilePath>
+            </File>
+            <File>
+              <FileName>input.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\HARDWARE\GAME\input.c</FilePath>
+            </File>
+            <File>
+              <FileName>map.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\HARDWARE\GAME\map.c</FilePath>
+            </File>
+            <File>
+              <FileName>physics.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\HARDWARE\GAME\physics.c</FilePath>
+            </File>
+            <File>
+              <FileName>render.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>..\HARDWARE\GAME\render.c</FilePath>
             </File>
           </Files>
         </Group>

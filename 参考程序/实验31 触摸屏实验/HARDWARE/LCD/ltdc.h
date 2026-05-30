@@ -42,6 +42,7 @@ typedef struct
 extern _ltdc_dev lcdltdc;		            //管理LCD LTDC参数
 extern LTDC_HandleTypeDef LTDC_Handler;	    //LTDC句柄
 extern DMA2D_HandleTypeDef DMA2D_Handler;   //DMA2D句柄
+extern u32 *ltdc_framebuf[2];               //LTDC frame buffer pointers
 
 #define LCD_PIXEL_FORMAT_ARGB8888       0X00    
 #define LCD_PIXEL_FORMAT_RGB888         0X01    
